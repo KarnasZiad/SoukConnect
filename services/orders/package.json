@@ -22,17 +22,17 @@
     "@soukconnect/contracts": "workspace:*",
     "@soukconnect/messaging": "workspace:*",
     "@soukconnect/service-kit": "workspace:*",
-    "fastify": "^5.12.7",
-    "postgres": "^3.4.9",
+    "fastify": "^5.12.10",
+    "postgres": "^3.4.11",
     "zod": "^4.6.7"
   },
   "devDependencies": {
     "@testcontainers/postgresql": "^11.14.0",
     "@testcontainers/rabbitmq": "^11.14.0",
-    "@types/node": "^22.20.5",
+    "@types/node": "^22.20.8",
     "@vitest/coverage-v8": "^4.1.12",
     "testcontainers": "^11.14.0",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "vitest": "^4.1.12"
   }
 }
